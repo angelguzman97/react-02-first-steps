@@ -1,0 +1,59 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > should match snapshot 1`] = `
+<div>
+  <div
+    data-testid="div-app"
+  >
+    <h1
+      data-testid="first-name-title"
+    >
+      Angel
+    </h1>
+    <h3>
+      Guzmán
+    </h3>
+    <h1>
+      No activo
+    </h1>
+    <p
+      class="mi-clase-favorita"
+    >
+      Dragon Ball, Naruto, Pokémon, Digimon
+    </p>
+    <p
+      style="background-color: rgb(250, 250, 250); border-radius: 20px; padding: 10px; margin-top: 20px;"
+    >
+      {"zipCode":"ABC-123","country":"Veracruz"}
+    </p>
+  </div>
+</div>
+`;
+
+exports[`MyAwesomeApp > should match snapshot 2`] = `
+<div
+  data-testid="div-app"
+>
+  <h1
+    data-testid="first-name-title"
+  >
+    Angel
+  </h1>
+  <h3>
+    Guzmán
+  </h3>
+  <h1>
+    No activo
+  </h1>
+  <p
+    class="mi-clase-favorita"
+  >
+    Dragon Ball, Naruto, Pokémon, Digimon
+  </p>
+  <p
+    style="background-color: rgb(250, 250, 250); border-radius: 20px; padding: 10px; margin-top: 20px;"
+  >
+    {"zipCode":"ABC-123","country":"Veracruz"}
+  </p>
+</div>
+`;
